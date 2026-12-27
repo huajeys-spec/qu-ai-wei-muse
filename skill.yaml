@@ -1,0 +1,5 @@
+name: "qu-ai-wei"
+title: "去 AI 味（qu-ai-wei）· Muse 头条适配版"
+description: "简体中文去AI味改写：保留事实、判断强度、限定词与作者声口。源自 LifelongLazyLearner/qu-ai-wei v0.12.0（MIT），2026-12-27 适配安装，仅复制 SKILL.md/references/LICENSE 等文本文件，未运行上游任何脚本。头条二创稿与小说推荐稿的去AI味环节，适配说明见 MUSE-ADAPTATION.md。"
+category: "Work and knowledge"
+include_in_prompt: true
